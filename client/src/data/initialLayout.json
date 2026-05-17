@@ -1,0 +1,135 @@
+{
+  "rootNodes": ["artboard_1"],
+  "imageUrl": "",
+  "nodes": {
+    "artboard_1": {
+      "x": 0,
+      "y": 0,
+      "id": "artboard_1",
+      "data": {
+        "preset": "instagram-post",
+        "showLabel": true,
+        "backgroundColor": "#ffffff"
+      },
+      "name": "Instagram Post",
+      "type": "artboard",
+      "style": {
+        "layout": {},
+        "visual": {}
+      },
+      "width": 1080,
+      "height": 1080,
+      "children": ["text_1", "product_1", "badge_1", "badge_text_1"]
+    },
+    "text_1": {
+      "x": 130,
+      "y": 170,
+      "id": "text_1",
+      "nx": 0.12,
+      "ny": 0.16,
+      "nw": 0.78,
+      "nh": 0.2,
+      "data": {
+        "content": "Luxury Comfort, Surprisingly Attainable"
+      },
+      "name": "Text",
+      "type": "text",
+      "style": {
+        "layout": {},
+        "visual": {
+          "color": {
+            "type": "solid",
+            "value": "#FFFFFF"
+          },
+          "fontSize": 72,
+          "fontFamily": "Arial",
+          "fontWeight": 700
+        }
+      },
+      "width": 840,
+      "height": 220,
+      "parentId": "artboard_1",
+      "fontSizeRatio": 0.066
+    },
+    "product_1": {
+      "x": 90,
+      "y": 570,
+      "id": "product_1",
+      "nx": 0.08,
+      "ny": 0.53,
+      "nw": 0.76,
+      "nh": 0.31,
+      "data": {
+        "fit": "cover",
+        "sourceUrl": ""
+      },
+      "name": "Product.png",
+      "type": "image",
+      "style": {
+        "layout": {},
+        "visual": {
+          "borderRadius": 0
+        }
+      },
+      "width": 825,
+      "height": 340,
+      "parentId": "artboard_1"
+    },
+    "badge_1": {
+      "x": 103,
+      "y": 437,
+      "id": "badge_1",
+      "nx": 0.096,
+      "ny": 0.405,
+      "nw": 0.148,
+      "nh": 0.142,
+      "data": {
+        "shapeType": "circle"
+      },
+      "name": "Circle",
+      "type": "shape",
+      "style": {
+        "layout": {},
+        "visual": {
+          "fill": {
+            "type": "solid",
+            "value": "#F4CF1B"
+          }
+        }
+      },
+      "width": 160,
+      "height": 154,
+      "parentId": "artboard_1"
+    },
+    "badge_text_1": {
+      "x": 130,
+      "y": 448,
+      "id": "badge_text_1",
+      "nx": 0.121,
+      "ny": 0.415,
+      "nw": 0.163,
+      "nh": 0.14,
+      "data": {
+        "content": "20%\nOFF"
+      },
+      "name": "Text",
+      "type": "text",
+      "style": {
+        "layout": {},
+        "visual": {
+          "color": {
+            "type": "solid",
+            "value": "#FFFFFF"
+          },
+          "fontSize": 56,
+          "fontFamily": "Arial",
+          "fontWeight": 700
+        }
+      },
+      "width": 176,
+      "height": 151,
+      "parentId": "artboard_1",
+      "fontSizeRatio": 0.052
+    }
+  }
+}
